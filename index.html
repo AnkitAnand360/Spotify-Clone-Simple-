@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - My Favourite Songs</title>
+    <link rel="icon" href="spotify icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li class="brand">
+            <img src="Spotify Music.png" alt="Spotify"> Spotify
+        </li>
+        <li>Home</li>
+        <li>About</li>
+    </ul>
+</nav>
+
+<div class="container">
+    <div class="song-list">
+        <h1>Liked Songs - No Copyright</h1>
+
+        <div class="songItem">
+            <img src="" alt="1">
+            <span class="songName">Deva Deva</span>
+            <span class="songListPlay">
+                <span class="timestamp">03:12</span>
+                <i id="0" class="fa-solid songItemPlay fa-circle-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img src="" alt="2">
+            <span class="songName">Teri Chahat Mein</span>
+            <span class="songListPlay">
+                <span class="timestamp">03:33</span>
+                <i id="1" class="fa-solid songItemPlay fa-circle-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img src="" alt="3">
+            <span class="songName">Let Me Love You</span>
+            <span class="songListPlay">
+                <span class="timestamp">03:26</span>
+                <i id="2" class="fa-solid songItemPlay fa-circle-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img src="" alt="4">
+            <span class="songName">Drunk N High</span>
+            <span class="songListPlay">
+                <span class="timestamp">03:35</span>
+                <i id="3" class="fa-solid songItemPlay fa-circle-play"></i>
+            </span>
+        </div>
+
+        <div class="songItem">
+            <img src="" alt="5">
+            <span class="songName">Dil Ki Baat</span>
+            <span class="songListPlay">
+                <span class="timestamp">03:00</span>
+                <i id="4" class="fa-solid songItemPlay fa-circle-play"></i>
+            </span>
+        </div>
+    </div>
+
+    <div class="song-banner"></div>
+</div>
+
+<div class="bottom">
+    <input type="range" id="myProgressBar" min="0" value="0" max="100">
+
+    <div class="icons">
+        <i class="fa-solid fa-backward" id="previous"></i>
+        <i class="fa-solid fa-circle-play" id="masterPlay"></i>
+        <i class="fa-solid fa-forward" id="next"></i>
+    </div>
+
+    <div class="songInfo">
+        <img src="gif.webp" id="gif">
+        <span id="masterSongName">Deva Deva</span>
+    </div>
+</div>
+
+<script src="https://kit.fontawesome.com/d6812c864e.js" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>
